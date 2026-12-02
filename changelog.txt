@@ -1,0 +1,8 @@
+1. patch del 24 novembre 2026 
+  1. aggiunte le ultime patch CVE del 2026 per PHP 
+  2. migliorata la visualizzazione del sito su dispositivi mobili
+
+2. patch del 2 dicembre 2026
+  1. migliorata la stabilità del sito
+  2. migliorata l'interazione con snake
+
